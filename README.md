@@ -17,8 +17,8 @@ Adjust the time range (expand/narrow) to analyze specific intervals in detail.
 
 ## 👥 Contributors
 * **Büşra Ceylan** - Frontend development - [@busracode](https://github.com/busracode)
-* **Enes Şaduman** - Project Contributor - [@enessaduman](https://github.com/enessaduman)
-* **Aleyna Öner** - Project Contributor - [@Aleynaonrr](https://github.com/Aleynaonrr)
+* **Enes Şaduman** - Data Cleaning & Preprocessing - [@enessaduman](https://github.com/enessaduman)
+* **Aleyna Öner** - Energy Database Development - [@Aleynaonrr](https://github.com/Aleynaonrr)
 * **Zeynep Arslan** - Project Contributor - [@zeyneptuana22](https://github.com/zeyneptuana22)
 * **Fatma Zehra Türk** - Project Contributor - [@zehraa2005](https://github.com/zehraa2005)
   
@@ -112,3 +112,4 @@ Proje3WEATHER_ENERGY/
 └── WEATHER_DATA/                      # Directory containing raw weather JSONs
 
 ````
+
